@@ -62,3 +62,11 @@ Base model perplexity: tensor(9.1034, device='cuda:0')
 
 Finetuned model perplexity: tensor(6.7041, device='cuda:0')
 
+
+
+
+
+The adapter weights for this run are hosted on Hugging Face:
+
+https://huggingface.co/JeduthunTheCreator/frankenstein-mistral-7b-qlora
+

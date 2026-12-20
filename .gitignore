@@ -6,7 +6,8 @@
 .ipynb_checkpoints/
 outputs/
 checkpoint-*/
-*.safetensors
+frankenstein-qlora-run3/*.json
+frankenstein-qlora-run3/*.safetensors
 
 # ===== PYTHON =====
 __pycache__/
