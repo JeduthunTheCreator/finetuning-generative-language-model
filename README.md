@@ -2,7 +2,7 @@
  
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers%20%7C%20PEFT-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers%20%7C%20PEFT-FFD21E?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/)
 [![Pandas](https://img.shields.io/badge/Pandas-3.0.1-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
  
 A generative language model fine-tuned with Hugging Face to write original *Frankenstein* fan fiction in the style of Mary Shelley.
@@ -114,17 +114,17 @@ There are two ways to use this project: load the fine-tuned model directly, or r
  
 ### Option 1: Use the fine-tuned model
  
-The trained adapter is hosted on the Hugging Face Hub: <!-- TODO: add link, e.g. https://huggingface.co/<your-username>/frankenstein-mistral-7b-qlora -->
+The trained adapter is hosted on the Hugging Face Hub: [frankenstein-mistral-7b-qlora](https://huggingface.co/JeduthunTheCreator/frankenstein-mistral-7b-qlora)
  
 1. Open the model page and accept the terms for the base model, [`mistralai/Mistral-7B-v0.3`](https://huggingface.co/mistralai/Mistral-7B-v0.3), which is gated.
-2. Log in with a Hugging Face access token by running `huggingface-cli login` (or `login()` from `huggingface_hub` in a notebook).
+2. Log in with a Hugging Face access token by running `hf auth login` (or `login()` from `huggingface_hub` in a notebook).
 3. Load the adapter. The base model is downloaded automatically:
  
 ```python
 from peft import AutoPeftModelForCausalLM
 from transformers import AutoTokenizer
  
-repo_id = "<your-username>/frankenstein-mistral-7b-qlora"
+repo_id = "JeduthunTheCreator/frankenstein-mistral-7b-qlora"
 model = AutoPeftModelForCausalLM.from_pretrained(repo_id, device_map="auto")
 tokenizer = AutoTokenizer.from_pretrained(repo_id)
 ```

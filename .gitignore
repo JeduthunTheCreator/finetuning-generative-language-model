@@ -1,6 +1,12 @@
 # ===== DATA FILES =====
-# Ignore all CSVs except creditcard.csv
+# Ignore all CSVs
 *.csv
+
+# ===== This project =====
+.ipynb_checkpoints/
+outputs/
+checkpoint-*/
+*.safetensors
 
 # ===== PYTHON =====
 __pycache__/
@@ -18,7 +24,6 @@ env/
 # ===== PACKAGING =====
 build/
 dist/
-*.egg-info/
 
 # ===== IDE =====
 .vscode/
